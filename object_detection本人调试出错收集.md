@@ -85,7 +85,7 @@ https://github.com/tensorflow/models/issues/3794
             learning_rate: .0001
           }
 
-调试时候图片上一个框也没有怎么回事
+**# 调试时候图片上一个框也没有怎么回事**
 在进行可视化的使用这个函数
 def visualize_boxes_and_labels_on_image_array(
     image,
